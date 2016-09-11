@@ -1,1 +1,1 @@
-What is footer?
+Write something in the footer.
